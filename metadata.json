@@ -1,0 +1,9 @@
+{
+  "name": "Kojo Luxecraft Marketplace",
+  "description": "A premium e-commerce platform for handmade machine-sewn bags with AI-powered assistance and real-time rider tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
